@@ -44,32 +44,37 @@ My areas of interest include:
 
 ## 🚀 Featured Projects
 
-### NetShield AI
+### 1. EcoScan
+An AI-powered clothing carbon footprint scanner that identifies clothing items and estimates their environmental impact and potential CO₂ savings.
+
+**Tech:** React, TypeScript, Python, FastAPI, Gemini AI, PostgreSQL
+
+[View Project](https://github.com/shrutisharma564/EcoScan)
+
+### 2. NetShield AI
 AI-based network anomaly detection and threat monitoring application.
 
 **Tech:** Python, FastAPI, React, TypeScript, PostgreSQL, Isolation Forest
 
 [View Project](https://github.com/shrutisharma564/NetShield-AI)
 
-### Smart Resume Scorer
+### 3. Smart Resume Scorer
 A resume-scoring application designed to parse resumes, evaluate candidates, and match skills.
 
 **Tech:** Java, Swing, MySQL, JDBC, Apache PDFBox
 
 [View Project](https://github.com/shrutisharma564/smart-resume-scorer)
 
-### EcoScan
-An application focused on environmental assessment and sustainability.
+### 4. NLP Compiler
+A natural language-based compiler that processes English-like commands and converts them into Python code.
 
-### NLP Compiler
-A compiler project involving natural language processing concepts and compiler design.
+**Tech:** Python, Flask, HTML, CSS, JavaScript
+
+**Features:** Tokenization, Parsing, AST Generation, Semantic Analysis, Symbol Table, Python Code Generation, Error Reporting.
+
+[View Project](https://github.com/shrutisharma564/NLP-Compiler)
 
 ## 💼 Experience
-
-### ShadowFox — Full Stack Developer Intern
-**October 2026**
-
-Worked on a full-stack dental clinic website project.
 
 ### Infosys Springboard — AI Virtual Internship
 **June 2026 – August 2026**
