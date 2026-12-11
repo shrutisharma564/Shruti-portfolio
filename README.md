@@ -1,6 +1,6 @@
 # Shruti Sharma — Developer Portfolio
 
-A personal developer portfolio showcasing my work, skills, projects, experience, certifications, and achievements.
+A personal developer portfolio showcasing my projects, technical skills, professional experience, certifications, and achievements.
 
 ## 🌐 Live Portfolio
 
@@ -8,113 +8,99 @@ A personal developer portfolio showcasing my work, skills, projects, experience,
 
 ## 👩‍💻 About Me
 
-Hi, I'm Shruti Sharma, a Computer Science Engineering student focused on building practical and user-friendly software applications.
+Hi, I'm Shruti Sharma, a Computer Science Engineering student at Graphic Era Hill University, focused on software development, problem-solving, and building practical applications.
 
-I'm primarily interested in:
-
+My areas of interest include:
 - Software Development
 - Full-Stack Development
 - Data Structures & Algorithms
-- Problem Solving
-- Web Development
-
-I enjoy turning ideas into working applications and continuously improving my development and problem-solving skills.
+- Artificial Intelligence & Machine Learning
+- Cloud Technologies
 
 ## 🛠️ Tech Stack
 
-### Programming
-- Java
-- C++
-- Python
-- C
-- JavaScript
+**Programming Languages**
+- Java, C++, Python, C, JavaScript
 
-### Software Development
-- Object-Oriented Programming
+**Core Computer Science**
 - Data Structures & Algorithms
-- Problem Solving
+- Object-Oriented Programming
+- DBMS, Operating Systems, Computer Networks
 
-### Web Development
-- HTML
-- CSS
-- JavaScript
-- Flask
+**Frontend**
+- React, TypeScript, HTML, CSS
 
-### Databases
-- MySQL
-- SQL
-- JDBC
+**Backend**
+- FastAPI, Flask, REST APIs, SQLAlchemy, JDBC
 
-### Core Computer Science
-- DBMS
-- Operating Systems
-- Computer Networks
-- Computer System Security
+**Databases**
+- MySQL, PostgreSQL, SQL
 
-### Tools & Cloud
-- Git
-- GitHub
-- AWS
-- Apache PDFBox
+**AI & Machine Learning**
+- Machine Learning, Anomaly Detection, Isolation Forest
+
+**Tools & Cloud**
+- Git, GitHub, Docker, Docker Compose, AWS, Apache PDFBox
 
 ## 🚀 Featured Projects
 
 ### NetShield AI
-Network anomaly and threat monitoring project using machine learning and traffic analysis.
+AI-based network anomaly detection and threat monitoring application.
 
-**Tech:** Python, Machine Learning, Cybersecurity
+**Tech:** Python, FastAPI, React, TypeScript, PostgreSQL, Isolation Forest
 
 [View Project](https://github.com/shrutisharma564/NetShield-AI)
 
 ### Smart Resume Scorer
-A Java-based application that parses resumes, evaluates candidates, matches skills, and ranks applicants.
+A resume-scoring application designed to parse resumes, evaluate candidates, and match skills.
 
 **Tech:** Java, Swing, MySQL, JDBC, Apache PDFBox
 
 [View Project](https://github.com/shrutisharma564/smart-resume-scorer)
 
-### Arena Master — League & Knockout Showdown
-A tournament management application implementing data structures for team registration, fixtures, leaderboards, and knockout rounds.
+### EcoScan
+An application focused on environmental assessment and sustainability.
 
-**Tech:** C++, Python, Flask, Data Structures
-
-[View Project](https://github.com/shrutisharma564/arena-master-league-knockout-showdown)
-
-### C-Minus Compiler
-A compiler project implementing lexical analysis, parsing, AST construction, semantic analysis, symbol tables, and code generation.
-
-**Tech:** C, Flex, Bison, Clang
+### NLP Compiler
+A compiler project involving natural language processing concepts and compiler design.
 
 ## 💼 Experience
 
-### GeeksforGeeks — Campus Mantri
-**June 2026 – Present**
+### ShadowFox — Full Stack Developer Intern
+**October 2026**
 
-Representing GeeksforGeeks at Graphic Era Hill University and supporting technical outreach, coding events, and learning initiatives.
+Worked on a full-stack dental clinic website project.
 
 ### Infosys Springboard — AI Virtual Internship
-**June 2026 – Present**
+**June 2026 – August 2026**
 
-Selected for Infosys Springboard Virtual Internship 7.0 and working on an AI-based network anomaly detection and threat monitoring project.
+Worked on NetShield AI, an AI-based network anomaly detection and threat monitoring project.
+
+### GeeksforGeeks — Campus Mantri
+**June 2026 – November 2026**
+
+Represented GeeksforGeeks at Graphic Era Hill University and supported technical outreach and coding initiatives.
 
 ## 🎓 Education
 
-**B.Tech in Computer Science Engineering**  
+**B.Tech — Computer Science and Engineering**  
 Graphic Era Hill University  
 2024 – 2028
 
 ## 📜 Certifications
 
-- AWS — Developing Generative Artificial Intelligence Solutions
-- AWS — Fundamentals of Machine Learning and Artificial Intelligence
-- Google · Coursera — AI Fundamentals
-- Infosys Springboard — AWS Certified Developer – Associate
+- AWS Certified Developer – Associate
+- Developing Generative Artificial Intelligence Solutions — AWS
+- Fundamentals of Machine Learning and Artificial Intelligence — AWS
+- AI Fundamentals — Google · Coursera
+- Infosys Springboard Internship 7.0 — Certificate of Completion
 
 ## 🏆 Achievements
 
-- Solved 150+ coding problems
-- Scored 91.2% in Class X
-- GeeksforGeeks Campus Mantri
+- Solved 150+ coding problems across coding platforms.
+- LeetCode 50 Days Badge 2026.
+- Unstop 30-Day POTD Badge.
+- Academic Excellence Award — Class X.
 
 ## 📫 Connect With Me
 
