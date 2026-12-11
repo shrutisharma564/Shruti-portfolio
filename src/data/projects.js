@@ -1,67 +1,70 @@
+
 export const projects = [
   {
     number: "01",
-    title: "NetShield AI",
-    type: "Python · Machine Learning · Cybersecurity",
+    title: "EcoScan",
+    type: "AI · Sustainability · Full Stack",
     description:
-      "Developed an AI-based network security system for detecting anomalous network activity and potential cybersecurity threats using Machine Learning.",
+      "AI-powered clothing carbon footprint scanner that identifies garments using Gemini AI and estimates their environmental impact.",
     details: [
-      "Network traffic analysis",
-      "Anomaly detection",
-      "Threat classification",
-      "Interactive monitoring dashboard"
+      "Gemini AI clothing recognition",
+      "Carbon footprint estimation",
+      "Reuse savings calculation",
+      "User dashboard and scan history",
+      "Rewards and badges system"
     ],
-    stack: ["Python", "Machine Learning", "Cybersecurity", "Anomaly Detection"],
-    github: "https://github.com/shrutisharma564/NetShield-AI",
+    stack: ["React", "TypeScript", "Python", "FastAPI", "Gemini AI", "PostgreSQL"],
+    github: "https://github.com/shrutisharma564/EcoScan",
     featured: true,
-    detailsLabel: "View Project"
+    detailsLabel: "View Features",
+    live: "https://eco-scan-zeta.vercel.app/"
   },
   {
     number: "02",
-    title: "Smart Resume Scorer",
-    type: "Java · Desktop",
+    title: "NetShield AI",
+    type: "AI · Machine Learning · Cybersecurity",
     description:
-      "Developed a Java desktop application for automated resume parsing, candidate evaluation, skill matching, and ranking using MySQL and Apache PDFBox.",
+      "AI-based network anomaly detection and threat monitoring system for identifying unusual network activity and potential security threats.",
     details: [
+      "Network traffic analysis",
+      "Machine learning-based anomaly detection",
+      "Threat monitoring",
+      "Interactive security dashboard"
+    ],
+    stack: ["Python", "Machine Learning", "React", "FastAPI", "PostgreSQL"],
+    github: "https://github.com/shrutisharma564/NetShield-AI"
+  },
+  {
+    number: "03",
+    title: "Smart Resume Scorer",
+    type: "Java · Desktop Application",
+    description:
+      "Java-based resume parsing and candidate evaluation application with skill matching, automated scoring and candidate ranking.",
+    details: [
+      "Automated resume parsing",
       "HashSet-based skill matching",
       "Greedy scoring",
       "O(n log n) candidate ranking",
-      "Authentication",
-      "Evaluation history",
       "PDF/CSV report generation"
     ],
     stack: ["Java", "Swing", "MySQL", "JDBC", "Apache PDFBox"],
     github: "https://github.com/shrutisharma564/smart-resume-scorer"
   },
   {
-    number: "03",
-    title: "C-Minus Compiler",
-    type: "C · Compiler Design",
-    description:
-      "Developed a C-Minus compiler in C, implementing lexical analysis and syntax parsing using Flex and Bison to process source programs based on formal grammar rules.",
-    details: [
-      "AST construction",
-      "Semantic analysis",
-      "Symbol table management",
-      "Type handling",
-      "Code generation for IA-32 assembly output"
-    ],
-    stack: ["C", "Flex", "Bison", "Clang", "Compiler Design"],
-    github: "https://github.com/shrutisharma564/Compiler",
-  },
-  {
     number: "04",
-    title: "Arena Master – League & Knockout Showdown",
-    type: "C++ · Python · Data Structures",
+    title: "NLP Compiler",
+    type: "Python · Compiler Design",
     description:
-      "Developed a tournament management system supporting league and knockout formats for team registration, match scheduling, result tracking, standings, and tournament progression.",
+      "Web-based compiler that translates English-like commands into Python code using lexical analysis, parsing, semantic analysis and code generation.",
     details: [
-      "Linked lists, trees, queues, stacks & graphs for tournament logic",
-      "Sorting algorithms for standings",
-      "Qt-based desktop GUI",
-      "Flask-based web interface"
+      "Tokenization and lexical analysis",
+      "Recursive-descent parsing",
+      "Abstract Syntax Tree generation",
+      "Semantic analysis and symbol table",
+      "Python code generation",
+      "Error detection and reporting"
     ],
-    stack: ["C++", "Python", "Flask", "Qt", "Data Structures"],
-    github: "https://github.com/shrutisharma564/arena-master-league-knockout-showdown"
+    stack: ["Python", "Flask", "HTML", "CSS", "JavaScript"],
+    github: "https://github.com/shrutisharma564/NLP-Compiler"
   }
 ];
